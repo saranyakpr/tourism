@@ -283,6 +283,7 @@ function ContactHeroSection({ title, subtitle, image }) {
     [8, -8]
   );
 
+  
   const handleHeroMouseMove = (e) => {
     if (reduceMotion || !heroRef.current) return;
 
