@@ -8,17 +8,32 @@ export default function Scrolltop() {
   const [scrollDirection, setScrollDirection] = useState("down");
 
   useEffect(() => {
+
     let lastScrollY = window.scrollY;
 
     const handleScroll = () => {
+
       const currentScrollY = window.scrollY;
+
+      const footer = document.querySelector("footer");
 
       setVisible(currentScrollY > 100);
 
-      if (currentScrollY < lastScrollY) {
-        setScrollDirection("up");
-      } else if (currentScrollY > lastScrollY) {
-        setScrollDirection("down");
+      if (footer) {
+        const footerTop = footer.getBoundingClientRect().top;
+
+        // Footer reach aana Up arrow
+        if (footerTop <= window.innerHeight) {
+          setScrollDirection("up");
+        }
+        // Up scroll pannumbothu Up arrow
+        else if (currentScrollY < lastScrollY) {
+          setScrollDirection("up");
+        }
+        // Down scroll pannumbothu Down arrow
+        else if (currentScrollY > lastScrollY) {
+          setScrollDirection("down");
+        }
       }
 
       lastScrollY = currentScrollY;
@@ -26,22 +41,32 @@ export default function Scrolltop() {
 
     window.addEventListener("scroll", handleScroll);
 
+    handleScroll();
+
     return () => {
       window.removeEventListener("scroll", handleScroll);
     };
+
   }, []);
 
   const handleClick = () => {
+
     if (scrollDirection === "down") {
-      window.scrollTo({
-        top: document.documentElement.scrollHeight,
-        behavior: "smooth"
+
+      const footer = document.querySelector("footer");
+
+      footer?.scrollIntoView({
+        behavior: "smooth",
+        block: "start"
       });
+
     } else {
+
       window.scrollTo({
         top: 0,
         behavior: "smooth"
       });
+
     }
   };
 
@@ -57,7 +82,7 @@ export default function Scrolltop() {
           transition-all duration-300 hover:scale-110"
           aria-label={
             scrollDirection === "down"
-              ? "Scroll to bottom"
+              ? "Scroll to footer"
               : "Scroll to top"
           }
         >

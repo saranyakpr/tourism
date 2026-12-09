@@ -1,6 +1,5 @@
-
 import React from "react";
-import { BrowserRouter as Router, Route, Routes } from "react-router-dom"
+import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
 
 import Home from "./pages/Home";
 import PlanYourTrip from "./pages/PlanYourTrip";
@@ -17,27 +16,31 @@ import Peacefullandscapes from "./pages/Peacefullandscapes";
 import Shopping from "./pages/Shopping";
 import Tourpackages from "./pages/Tourpackages";
 
+import Scrolltop from "./component/Scrolltop";
+
 export default function App() {
   return (
-    
-      <Router>
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/planyourtrip" element={<PlanYourTrip />} />
-          <Route path="/taste-trails" element={<TasteTrails />} />
-          <Route path="/about" element={<About />} />
-          <Route path="/contact" element={<Contact />} />
-          <Route path="/reviews" element={<Reviews />} />
-          <Route path="/destination" element={<Destination />} />
-          <Route path="/chasing-waterfalls" element={<Chasingwaterfalls />} />
-          <Route path="/dam" element={<Dam />} />
-          <Route path="/into-green" element={<Intogreen />} />
-          <Route path="/peaceful-landscapes" element={<Peacefullandscapes />} />
-          <Route path="/journey" element={<Journey />} />
-          <Route path="/shopping" element={<Shopping />} />
-          <Route path="/tour-packages" element={<Tourpackages />} />
-        </Routes>
-      </Router>
-  
+    <Router>
+
+      <Scrolltop />
+
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/planyourtrip" element={<PlanYourTrip />} />
+        <Route path="/taste-trails" element={<TasteTrails />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
+        <Route path="/reviews" element={<Reviews />} />
+        <Route path="/destination" element={<Destination />} />
+        <Route path="/chasing-waterfalls" element={<Chasingwaterfalls />} />
+        <Route path="/dam" element={<Dam />} />
+        <Route path="/into-green" element={<Intogreen />} />
+        <Route path="/peaceful-landscapes" element={<Peacefullandscapes />} />
+        <Route path="/journey" element={<Journey />} />
+        <Route path="/shopping" element={<Shopping />} />
+        <Route path="/tour-packages" element={<Tourpackages />} />
+      </Routes>
+
+    </Router>
   );
 }
