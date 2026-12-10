@@ -3,6 +3,8 @@ import React from "react";
 import { Link } from "react-router-dom";
 import Homenavbar from "../component/Homenavbar";
 import Footer from "../component/Footer"
+import { TiLocationArrow } from "react-icons/ti";
+import { FaArrowRightLong } from "react-icons/fa6";
 
 const hiddenPlaces = [
   {
@@ -12,7 +14,7 @@ const hiddenPlaces = [
     description:
       "Discover a peaceful reservoir surrounded by green hills and beautiful natural scenery.",
     image:
-      "hid4.jpg",
+      "hid4.webp",
     
   },
   {
@@ -22,7 +24,7 @@ const hiddenPlaces = [
     description:
       "A scenic countryside destination with mountain views, fresh air and peaceful surroundings.",
     image:
-      "adavi.jpg",
+      "adavi.webp",
    
   },
   {
@@ -32,7 +34,7 @@ const hiddenPlaces = [
     description:
       "Enjoy the charm of calm waters, green landscapes and the beauty of the Western Ghats.",
     image:
-      "hid3.avif",
+      "hid3.webp",
    
   },
   {
@@ -42,7 +44,7 @@ const hiddenPlaces = [
     description:
       "Explore beautiful hill surroundings and experience the peaceful charm of this region.",
     image:
-      "hid6.jpg",
+      "hid6.webp",
     
   },
 ];
@@ -57,7 +59,7 @@ export default function Dam() {
       <section className="relative flex min-h-[85vh] items-center overflow-hidden">
 
         <img
-  src="hid1.jpg"
+  src="hid1.webp"
   alt="Beautiful hidden mountain destination"
   className="absolute inset-0 h-full w-full object-cover animate-[damZoom_16s_ease-in-out_infinite_alternate]"
 />
@@ -157,7 +159,7 @@ export default function Dam() {
             <div className="absolute -right-5 -top-5 h-full w-full rounded-[30px] border-2 border-[#b5c8a3]" />
 
             <img
-              src="hid2.jpg"
+              src="hid2.webp"
               alt="Peaceful nature escape"
               className="relative h-[420px] w-full rounded-[30px] object-cover shadow-xl transition duration-700 hover:scale-[1.02]"
             />
@@ -467,13 +469,13 @@ export default function Dam() {
           <div className="relative h-[420px]">
 
             <img
-              src="hid7.jpg"
+              src="hid7.webp"
               alt="Mountain escape"
               className="absolute left-0 top-4 h-64 w-[65%] rounded-[25px] object-cover shadow-xl transition duration-500 hover:-translate-y-3"
             />
 
             <img
-              src="hid8.jpg"
+              src="hid8.webp"
               alt="Lake and mountains"
               className="absolute bottom-0 right-0 h-64 w-[65%] rounded-[25px] border-8 border-[#f6f8ef] object-cover shadow-xl transition duration-500 hover:translate-y-3"
             />
@@ -516,7 +518,7 @@ export default function Dam() {
         to="/tour-packages"
         className="inline-flex min-w-[220px] items-center justify-center gap-3 rounded-full bg-[#e1edcf] px-8 py-4 font-bold text-[#294333] shadow-lg transition duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-xl"
       >
-        Explore Tour Packages →
+        Explore Tour Packages <span><FaArrowRightLong /></span>
       </Link>
 
       {/* All Destinations */}
@@ -524,7 +526,7 @@ export default function Dam() {
         to="/destination"
         className="inline-flex min-w-[220px] items-center justify-center gap-3 rounded-full border border-white/60 px-8 py-4 font-bold text-white transition duration-300 hover:-translate-y-1 hover:bg-white hover:text-[#315b42]"
       >
-        Explore Destinations ↗
+        Explore Destinations <TiLocationArrow className="text-[1.5rem] ml-2" />
       </Link>
 
     </div>

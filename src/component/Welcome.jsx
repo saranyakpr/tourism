@@ -7,21 +7,21 @@ export default function Welcome() {
 
   const reduceMotion = useReducedMotion();
 
-  const backgroundImage = "/Courtallam.jpg";
+  const backgroundImage = "/Courtallam.webp";
 
   const images = [
     {
-      image: "dam.jpg",
+      image: "dam.webp",
       title: "Beautiful Dams",
       className: "animate-float"
     },
     {
-      image: "/temple.jpg",
+      image: "/temple.webp",
       title: "Historical Temple",
       className: "animate-float-delay"
     },
     {
-      image: "/temple1.jpg",
+      image: "/temple1.webp",
       title: "Mountain Temple ",
       className: "animate-float-slow"
     }

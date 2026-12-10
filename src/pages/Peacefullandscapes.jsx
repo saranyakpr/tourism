@@ -2,6 +2,8 @@ import React from "react";
 import { Link } from "react-router-dom";
 import Homenavbar from "../component/Homenavbar";
 import Footer from "../component/Footer"
+import { TiLocationArrow } from "react-icons/ti";
+import { FaArrowRightLong } from "react-icons/fa6";
 const style = document.createElement("style");
 style.innerHTML = `
 @keyframes zoomEffect {
@@ -30,21 +32,21 @@ const places = [
     name: "Ottakal Viewpoint",
     subtitle: "Calm waters surrounded by green hills",
     image:
-      "ottakal.jpg",
+      "ottakal.webp",
     tag: "SCENIC VIEW",
   },
   {
     name: "Anniyan Parai Viewpoint",
     subtitle: "Beautiful mountain views and fresh air",
     image:
-      "anniyan.jpg",
+      "anniyan.webp",
     tag: "MOUNTAIN BEAUTY",
   },
   {
     name: "Karuppanadhi Dam",
     subtitle: "A relaxing spot surrounded by nature",
     image:
-      "kadana.jpg",
+      "kadana.webp",
     tag: "SERENE SPOT",
   },
 ];
@@ -57,7 +59,7 @@ export default function Peacefullandscapes() {
       {/* Hero */}
      <section className="relative flex min-h-screen items-center overflow-hidden">
       <img
-  src="hid9.jpg"
+  src="hid9.webp"
   alt="Peaceful mountain landscape"
   className="absolute inset-0 h-full w-full object-cover animate-[zoomEffect_15s_ease-in-out_infinite_alternate]"
 />
@@ -356,7 +358,7 @@ export default function Peacefullandscapes() {
         to="/tour-packages"
         className="inline-flex min-w-[220px] items-center justify-center gap-3 rounded-full bg-[#e1edcf] px-8 py-4 font-bold text-[#294333] shadow-lg transition duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-xl"
       >
-        Explore Tour Packages →
+        Explore Tour Packages <span><FaArrowRightLong /></span>
       </Link>
 
       {/* All Destinations */}
@@ -364,7 +366,7 @@ export default function Peacefullandscapes() {
         to="/destination"
         className="inline-flex min-w-[220px] items-center justify-center gap-3 rounded-full border border-white/60 px-8 py-4 font-bold text-white transition duration-300 hover:-translate-y-1 hover:bg-white hover:text-[#315b42]"
       >
-        Explore Destinations ↗
+        Explore Destinations <TiLocationArrow className="text-[1.5rem] ml-2" />
       </Link>
 
     </div>

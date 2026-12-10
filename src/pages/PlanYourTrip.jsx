@@ -10,37 +10,37 @@ const tripTypes = [
     id: "couple",
     title: "Couple Trip",
     description: "A relaxed getaway for two.",
-    image: "/images/couple trip.jpg",
+    image: "/images/couple trip.webp",
   },
   {
     id: "family",
     title: "Family Trip",
     description: "A fun and comfortable family outing.",
-    image: "/images/family trip.jpg",
+    image: "/images/family trip.webp",
   },
   {
     id: "friends",
     title: "Friends Trip",
     description: "Explore Tenkasi together with friends.",
-    image: "public/images/friends trip.png",
+    image: "public/images/friends trip.webp",
   },
   {
     id: "office",
     title: "Office Trip",
     description: "Enjoy a refreshing trip with your colleagues.",
-    image: "/images/office trip.jpg",
+    image: "/images/office trip.webp",
   },
   {
     id: "education",
     title: "Education Trip",
     description: "Plan a memorable educational tour.",
-    image: "/images/education trip.jpg",
+    image: "/images/education trip.webp",
   },
   {
     id: "solo",
     title: "Solo Trip",
     description: "Explore Tenkasi at your own pace.",
-    image: "/images/solo trip.jpg",
+    image: "/images/solo trip.webp",
   },
 ];
 
@@ -300,7 +300,7 @@ export default function PlanYourTrip() {
     <main
       className="relative isolate min-h-screen overflow-hidden bg-[#f7f8ef] bg-cover bg-center bg-fixed text-slate-900"
       style={{
-        backgroundImage: "url('/images/tenkasi background.png')",
+        backgroundImage: "url('/images/tenkasi background.webp')",
         backgroundAttachment: "fixed",
         backgroundSize: "cover",
         backgroundPosition: "center",

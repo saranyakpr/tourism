@@ -22,25 +22,25 @@ export default function Hero() {
   const images = [
      {
       name: "Tigerfall",
-      url: "/tiger.jpg"
+      url: "/tiger.webp"
     },
     {
       name: " Main Waterfall",
-      url: "/Courtallam.jpg"
+      url: "/Courtallam.webp"
     },
    
     {
       name: "Waterfall",
-      url: "/fall2.jpg"
+      url: "/fall2.webp"
     },
     {
       name: "old waterfall",
-      url: "/senba1.jpg"
+      url: "/senba1.webp"
     },
     
     {
       name: "Hiddenfall",
-      url: "/senba.JPG"
+      url: "/senba.webp"
     },
   ];
 

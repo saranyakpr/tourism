@@ -1,6 +1,6 @@
 
 import React, { useState, useEffect } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import {
   Home,
   Info,
@@ -37,6 +37,8 @@ export default function Homenavbar() {
 { name: "Contact", icon: <Phone size={20} />, link: "/contact" },
   ];
 
+  const nav = useNavigate();
+
   return (
     <header className="fixed top-0 left-0 w-full min-h-20
       bg-gradient-to-r from-white via-green-50 to-orange-50
@@ -46,11 +48,11 @@ export default function Homenavbar() {
         min-h-20 flex items-center justify-between gap-2">
 
         {/* Logo */}
-        <div className="flex items-center gap-1 sm:gap-2 shrink-0">
-          <div className="w-8 h-8 sm:w-12 sm:h-12 md:w-14 md:h-14
+        <div className="flex items-center gap-1 sm:gap-2 shrink-0 cursor-pointer" onClick={() => nav("/")}>
+          {/* <div className="w-8 h-8 sm:w-12 sm:h-12 md:w-14 md:h-14
             rounded-full bg-white p-0.5 shadow-md border border-green-200">
             <img
-              src="/tenkasi-logo.png"
+              src="/image.png"
               alt="Tenkasi Tourism Logo"
               className="w-full h-full rounded-full object-cover"
             />
@@ -63,7 +65,8 @@ export default function Homenavbar() {
            <p className="text-sm font-medium text-green-700">
   Explore Tenkasi
 </p>
-          </div>
+          </div> */}
+          <img src="/image.png" alt="Tenkasi Tourism Logo" className="w-30 h-20" />
         </div>
 
         {/* Desktop Navigation */}
@@ -133,7 +136,7 @@ export default function Homenavbar() {
 
               <div className="flex items-center gap-2">
                 <img
-                  src="/tenkasi-logo.png"
+                  src="/image.png"
                   alt="Tenkasi Tourism Logo"
                   className="w-10 h-10 rounded-full object-cover"
                 />

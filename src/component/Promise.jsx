@@ -20,28 +20,28 @@ export default function Promise() {
       description:
         "Your safety is our priority. Enjoy every journey with comfort and peace of mind.",
       image:
-        "/safe.jpg"
+        "/safe.webp"
     },
     {
       icon: <MapPin size={32} />,
       title: "Local Experiences",
       description:
         "Explore hidden places, local culture and the natural beauty of Tenkasi.",
-      image: "/local.jpg"
+      image: "/local.webp"
     },
     {
       icon: <Heart size={32} />,
       title: "Personal Care",
       description:
         "We make every trip special with friendly support and personal attention.",
-      image: "/care.jpg"
+      image: "/care.webp"
     },
     {
       icon: <Compass size={32} />,
       title: "Best Guidance",
       description:
         "Discover amazing destinations with helpful travel information and guidance.",
-      image: "/guide.jpg"
+      image: "/guide.webp"
     },
   ];
 
@@ -68,7 +68,7 @@ export default function Promise() {
       className="relative w-full min-h-screen py-16 px-5 md:px-12 bg-cover bg-center overflow-hidden flex items-center"
       style={{
         backgroundImage:
-          "url('/lake.jpg')"
+          "url('/lake.webp')",
       }}
     >
 

@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import Homenavbar from "../component/Homenavbar";
 import Footer from "../component/Footer"
+import { TiLocationArrow } from "react-icons/ti";
 
 const hiddenPlaces = [
   
@@ -12,7 +13,7 @@ const hiddenPlaces = [
     description:
       "Popular temple-side shopping area.",
     image:
-      "shop1.jpg",
+      "shop1.webp",
     
   },
   {
@@ -22,7 +23,7 @@ const hiddenPlaces = [
     description:
       "Vegetables, fruits, groceries and local market shopping.",
     image:
-      "shop3.jpg",
+      "shop3.webp",
     
   },
   {
@@ -32,7 +33,7 @@ const hiddenPlaces = [
     description:
       "Textiles, jewellery and traditional shops.",
     image:
-      "shop2.jpg",
+      "shop2.webp",
   
   },
   {
@@ -42,7 +43,7 @@ const hiddenPlaces = [
     description:
       "Traditional shopping street near Kasi Viswanathar Temple. Clothes, flowers and everyday shopping.",
     image:
-      "shop4.jpg",
+      "shop4.webp",
   
   },
 ];
@@ -58,7 +59,7 @@ export default function Shopping() {
 
         
 <img
-  src="shop8.jpg"
+  src="shop8.webp"
   alt="Hidden mountain landscape"
   className="absolute inset-0 h-full w-full object-cover animate-[heroZoom_18s_ease-in-out_infinite_alternate]"
 />
@@ -372,7 +373,7 @@ export default function Shopping() {
         to="/destination"
         className="inline-flex items-center justify-center rounded-full border border-white/50 px-8 py-4 font-bold text-white transition duration-300 hover:-translate-y-1 hover:bg-white hover:text-[#315b42]"
       >
-        Explore Destinations ↗
+        Explore Destinations <TiLocationArrow className="text-[1.5rem] ml-2" />
       </Link>
 
     </div>

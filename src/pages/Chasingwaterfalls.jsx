@@ -3,6 +3,9 @@ import React from "react";
 import { Link } from "react-router-dom";
 import Homenavbar from "../component/Homenavbar";
 import Footer from "../component/Footer"
+import { LucideArrowUpRight } from "lucide-react";
+import { TiLocationArrow } from "react-icons/ti";
+import { FaArrowRightLong } from "react-icons/fa6";
 
 const waterfalls = [
   {
@@ -11,7 +14,7 @@ const waterfalls = [
     category: "THE FAMOUS FALLS",
     description:
       "Experience the refreshing beauty of Courtallam Main Falls, surrounded by scenic hills and natural greenery.",
-    image: "/mainfalll.jpg",
+    image: "/mainfalll.webp",
     
   },
   {
@@ -20,7 +23,7 @@ const waterfalls = [
     category: "FIVE STREAMS OF BEAUTY",
     description:
       "Discover the unique beauty of five separate streams flowing through a beautiful natural setting.",
-    image: "/fivefalls.jpg",
+    image: "/fivefalls.webp",
     
   },
   {
@@ -29,7 +32,7 @@ const waterfalls = [
     category: "NATURE'S REFRESHMENT",
     description:
       "Enjoy a peaceful waterfall experience with beautiful surroundings and refreshing natural scenery.",
-    image: "/mainfalll1.jpg",
+    image: "/mainfalll1.webp",
   
   },
   {
@@ -38,7 +41,7 @@ const waterfalls = [
     category: "A HIDDEN WATER ESCAPE",
     description:
       "Explore another beautiful waterfall destination and enjoy the charm of flowing water and greenery.",
-    image: "/tiger.jpg",
+    image: "/tiger.webp",
     
   },
 ];
@@ -71,7 +74,7 @@ export default function Chasingwaterfalls() {
 
         {/* Only this hero image will zoom */}
         <img
-          src="/natureex5.jpg"
+          src="/natureex5.webp"
           alt="Beautiful waterfall surrounded by greenery"
           className="waterfall-hero-image absolute inset-0 h-full w-full object-cover"
         />
@@ -175,7 +178,7 @@ export default function Chasingwaterfalls() {
             <div className="absolute -right-5 -top-5 h-full w-full rounded-[30px] border-2 border-[#b5c8a3]" />
 
             <img
-              src="/natureex6.jpg"
+              src="/natureex6.webp"
               alt="Water flowing through green nature"
               className="relative h-[420px] w-full rounded-[30px] object-cover shadow-xl transition duration-700 hover:scale-[1.02]"
             />
@@ -438,7 +441,7 @@ export default function Chasingwaterfalls() {
 
           <div className="group relative h-[300px] overflow-hidden rounded-[25px] md:col-span-2 md:h-full">
             <img
-              src="/natureex5.jpg"
+              src="/natureex5.webp"
               alt="Waterfall in the forest"
               className="h-full w-full object-cover transition duration-700 group-hover:scale-110"
             />
@@ -452,7 +455,7 @@ export default function Chasingwaterfalls() {
 
             <div className="group relative h-[220px] overflow-hidden rounded-[25px] md:h-full">
               <img
-                src="/intoo1.jpg"
+                src="/intoo1.webp"
                 alt="Water and mountain landscape"
                 className="h-full w-full object-cover transition duration-700 group-hover:scale-110"
               />
@@ -464,7 +467,7 @@ export default function Chasingwaterfalls() {
 
             <div className="group relative h-[220px] overflow-hidden rounded-[25px] md:h-full">
               <img
-                src="/natureex2.jpg"
+                src="/natureex2.webp"
                 alt="Green forest"
                 className="h-full w-full object-cover transition duration-700 group-hover:scale-110"
               />
@@ -507,14 +510,14 @@ export default function Chasingwaterfalls() {
               to="/tour-packages"
               className="inline-flex min-w-[220px] items-center justify-center gap-3 rounded-full bg-[#e1edcf] px-8 py-4 font-bold text-[#294333] shadow-lg transition duration-300 hover:-translate-y-1 hover:bg-white"
             >
-              Explore Tour Packages <span>→</span>
+              Explore Tour Packages <span><FaArrowRightLong /></span>
             </Link>
 
             <Link
               to="/destination"
               className="inline-flex min-w-[220px] items-center justify-center rounded-full border border-white/50 px-8 py-4 font-bold text-white transition duration-300 hover:-translate-y-1 hover:bg-white/10"
             >
-              Explore Destinations ↗
+              Explore Destinations <TiLocationArrow className="text-[1.5rem] ml-2" />
             </Link>
 
           </div>

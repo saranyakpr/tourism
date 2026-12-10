@@ -67,11 +67,11 @@ const packages = [
     price: 1299,
     location: "Courtallam",
     
-    image: "/newfall.jpg",
+    image: "/newfall.webp",
     gallery: [
-    "fall2.jpg",
-    "fivefalls.jpg",
-    "newfall.jpg"
+    "fall2.webp",
+    "fivefalls.webp",
+    "newfall.webp"
   ],
     description:
       "Enjoy a refreshing Courtallam trip with pickup, hotel fresh-up, breakfast and visits to the region's famous waterfalls.",
@@ -104,10 +104,10 @@ const packages = [
     price: 3499,
     location: "Shenkottai",
   
-    image: "/ghats2.jpg",
+    image: "/ghats2.webp",
    gallery: [
-    "hid1.jpg",
-    "ghats2.jpg",
+    "hid1.webp",
+    "ghats2.webp",
     "ghats1.png"
   ],
     description:
@@ -148,10 +148,10 @@ const packages = [
     price: 1599,
     location: "Tenkasi",
   
-    image: "/newtemp1.jpg",
+    image: "/newtemp1.webp",
     gallery: [
     "newtemp.jpg",
-    "newtemp1.jpg",
+    "newtemp1.webp",
     "newtemp2.avif"
   ],
     description:
@@ -187,7 +187,7 @@ const packages = [
     price: 1899,
     location: "Gundar",
   
-    image: "/photo4.avif",
+    image: "/photo4.webp",
     gallery: [
     "newdam.avif",
     "newdam1.avif",
@@ -226,10 +226,10 @@ const packages = [
     price: 4299,
     location: "Tenkasi District",
   
-    image: "/fam2.jpg",
+    image: "/fam2.webp",
     gallery: [
     "thril.jpg",
-    "fivefalls.jpg",
+    "fivefalls.webp",
     "newdam2.jpg"
   ],
     description:
@@ -271,10 +271,10 @@ const packages = [
     price: 6499,
     location: "Tenkasi District",
     
-    image: "/grand1.jpg",
+    image: "/grand1.webp",
     gallery: [
     "fun1.jpg",
-    "newtemp1.jpg",
+    "newtemp1.webp",
     "newfall5.jpg"
   ],
     description:
@@ -565,7 +565,7 @@ useEffect(() => {
           <div className="relative hidden h-[470px] lg:block">
             <div className="tp-float absolute right-8 top-3 h-[410px] w-[300px] overflow-hidden rounded-[160px] border-[7px] border-white/20 shadow-2xl">
               <img
-                src="photo4.avif"
+                src="photo4.webp"
                 alt="Green mountain landscape"
                 className="h-full w-full object-cover"
               />
@@ -573,7 +573,7 @@ useEffect(() => {
 
             <div className="tp-float absolute bottom-0 left-0 w-60 rounded-3xl border border-white/30 bg-white/15 p-3 shadow-2xl backdrop-blur-xl" style={{ animationDelay: "1s" }}>
               <img
-                src="ottakal.jpg"
+                src="ottakal.webp"
                 alt="Waterfall"
                 className="h-32 w-full rounded-2xl object-cover"
               />
@@ -650,7 +650,7 @@ useEffect(() => {
 
           <div className="min-h-[330px] overflow-hidden">
             <img
-              src="lake.jpg"
+              src="lake.webp"
               alt="Sunlight in a green forest"
               className="h-full min-h-[330px] w-full object-cover transition duration-1000 hover:scale-105"
             />
@@ -902,7 +902,7 @@ useEffect(() => {
         <div className="tp-animate relative mx-auto flex min-h-[400px] max-w-7xl items-center overflow-hidden rounded-[2rem] bg-[#153b29]">
 
           <img
-            src="natureex1.jpg"
+            src="natureex1.webp"
             alt="Beautiful forest landscape"
             className="absolute inset-0 h-full w-full object-cover opacity-50"
           />

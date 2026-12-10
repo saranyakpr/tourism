@@ -484,7 +484,7 @@ export default function Contact() {
         <ContactHeroSection
           title="Let's Connect"
           subtitle="Have a question about visiting Tenkasi? We would love to hear from you."
-          image="/images/grass.png"
+          image="/images/grass.webp"
         />
 
         <main className="mx-auto w-full max-w-7xl px-5 md:px-8">

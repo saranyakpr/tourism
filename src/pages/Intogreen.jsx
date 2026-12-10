@@ -3,6 +3,8 @@ import React from "react";
 import { Link } from "react-router-dom";
 import Homenavbar from "../component/Homenavbar";
 import Footer from"../component/Footer"
+import { TiLocationArrow } from "react-icons/ti";
+import { FaArrowRightLong } from "react-icons/fa6";
 const naturePlaces = [
  
   {
@@ -12,7 +14,7 @@ const naturePlaces = [
     description:
       "Explore the scenic surroundings of Manimuthar with its dam, hills and refreshing natural beauty.",
     image:
-      "kallaru.jpg",
+      "kallaru.webp",
     
   },
   {
@@ -22,7 +24,7 @@ const naturePlaces = [
     description:
       "Discover breathtaking mountain scenery, rich greenery and the beauty of the Western Ghats.",
     image:
-      "western.jpg",
+      "western.webp",
   },
  
 ];
@@ -37,7 +39,7 @@ export default function Intogreen() {
       <section className="relative flex min-h-[85vh] items-center overflow-hidden">
 
        <img
-  src="lake.jpg"
+  src="lake.webp"
   alt="Beautiful green mountain landscape"
   className="absolute inset-0 h-full w-full object-cover animate-[zoomInOut_16s_ease-in-out_infinite_alternate]"
 />
@@ -395,7 +397,7 @@ export default function Intogreen() {
 
           <div className="group relative h-[300px] overflow-hidden rounded-[25px] md:col-span-2 md:h-full">
             <img
-              src="natureex1.jpg"
+              src="natureex1.webp"
               alt="Beautiful green forest"
               className="h-full w-full object-cover transition duration-700 group-hover:scale-110"
             />
@@ -408,7 +410,7 @@ export default function Intogreen() {
           <div className="grid gap-5 md:grid-rows-2">
             <div className="group relative h-[220px] overflow-hidden rounded-[25px] md:h-full">
               <img
-                src="natureex2.jpg"
+                src="natureex2.webp"
                 alt="Green valley"
                 className="h-full w-full object-cover transition duration-700 group-hover:scale-110"
               />
@@ -420,7 +422,7 @@ export default function Intogreen() {
 
             <div className="group relative h-[220px] overflow-hidden rounded-[25px] md:h-full">
               <img
-                src="natureex6.jpg"
+                src="natureex6.webp"
                 alt="Forest greenery"
                 className="h-full w-full object-cover transition duration-700 group-hover:scale-110"
               />
@@ -469,14 +471,14 @@ export default function Intogreen() {
         to="/tour-packages"
         className="inline-flex min-w-[220px] items-center justify-center gap-3 rounded-full bg-[#e1edcf] px-8 py-4 font-bold text-[#294333] shadow-lg transition duration-300 hover:-translate-y-1 hover:bg-white"
       >
-        Explore Tour Packages →
+        Explore Tour Packages  <span><FaArrowRightLong /></span>
       </Link>
 
       <Link
         to="/destination"
         className="inline-flex min-w-[220px] items-center justify-center rounded-full border border-white/50 px-8 py-4 font-bold text-white transition duration-300 hover:-translate-y-1 hover:bg-white/10"
       >
-        Explore Destinations ↗
+        Explore Destinations <TiLocationArrow className="text-[1.5rem] ml-2" />
       </Link>
 
     </div>

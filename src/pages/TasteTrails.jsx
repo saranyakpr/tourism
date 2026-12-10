@@ -19,7 +19,7 @@ const areas = [
         id: 1,
         name: "Sri Madhuram",
         foodType: "veg",
-        image: "/maduram.jpg",
+        image: "/maduram.webp",
         location: "Courtallam Road, Tenkasi",
         timings: "8:00 AM – 10:00 PM (listed daily hours)",
         menu: {
@@ -51,7 +51,7 @@ const areas = [
         id: 3,
         name: "Raj Mess",
         foodType: "veg",
-        image: "/raj mess.jpg.jpeg",
+        image: "/raj mess.webp",
         location: "Meela Maasi Veethi, Near Old Bus Stand, Tenkasi",
         timings: "Breakfast: 7:00 AM – 11:00 AM | Lunch: 12:00 PM – 3:00 PM | Dinner: 6:00 PM – 10:00 PM (listed hours)",
         menu: {
@@ -69,7 +69,7 @@ const areas = [
         id: 4,
         name: "Althaf Food Court",
         foodType: "both",
-        image: "/althaf.jpg.jpeg",
+        image: "/althaf.webp",
         location: "Kuthukal Valasai, Tenkasi",
         timings: "12:00 PM – 11:30 PM (listed daily hours)",
         menu: {
@@ -82,7 +82,7 @@ const areas = [
         id: 5,
         name: "Maurya",
         foodType: "both",
-        image: "/maurya.jpg",
+        image: "/maurya.webp",
         location: "East Car Street, Tenkasi",
         timings: "8:00 AM – 10:00 PM",
         menu: {
@@ -100,7 +100,7 @@ const areas = [
         id: 6,
         name: "Kalari Kari Virundhu",
         foodType: "both",
-        image: "/kari.avif",
+        image: "/kari.webp",
         location: "Tenkasi–Madurai Road, Near New Bus Stand, Tenkasi",
         timings: "12:30 PM – 11:00 PM (official restaurant website hours)",
         menu: {
@@ -118,7 +118,7 @@ const areas = [
         id: 7,
         name: "Topi Vappa",
         foodType: "both",
-        image: "/Topi1.jpeg",
+        image: "/Topi1.webp",
         location: "123/10, Kuthukalvalasai, Madurai Main Road, Tenkasi",
         timings: "11:30 AM – 11:00 PM (listed daily hours)",
         menu: {
@@ -136,7 +136,7 @@ const areas = [
         id: 8,
         name: "Border Rahmath",
         foodType: "both",
-        image: "/border.jpg",
+        image: "/border.webp",
         location: "Shencottai Road, Piranoor Border, Tenkasi",
         timings: "11:45 AM – 10:00 PM",
         menu: {
@@ -184,7 +184,7 @@ const areas = [
 ];
 
 const heroSlides = [
-  { id: 1, name: "Chilli Parotta & Kothu Parotta", image: "/images/chilli-parotta.jpg", fit: "cover" },
+  { id: 1, name: "Chilli Parotta & Kothu Parotta", image: "/images/chilli-parotta.webp", fit: "cover" },
   { id: 2, name: "Chicken Curry", image: "/chicken.jpeg", fit: "cover" },
   { id: 3, name: "Kadayanallur Biryani", image: "/biriyani.jpeg", fit: "cover" },
   { id: 4, name: "Puliyankudi Lemon Pickle", image: "/pickle.jpeg", fit: "cover" }

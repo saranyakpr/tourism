@@ -524,7 +524,7 @@ export default function Reviews() {
             repeat: Infinity,
             ease: "easeInOut",
           }}
-          src="images/contact-hero.jpg"
+          src="images/contact-hero.webp"
           alt="Beautiful waterfall and green nature"
           className="absolute inset-0 h-full w-full object-cover"
         />
@@ -544,7 +544,7 @@ export default function Reviews() {
             style={{ transform: "perspective(900px) rotateY(-16deg)" }}
           >
             <img
-              src="images/privatefalls.jpg"
+              src="images/privatefalls.webp"
               alt="Tenkasi waterfall scenery"
               className="h-24 w-full rounded-xl object-cover"
             />
@@ -565,7 +565,7 @@ export default function Reviews() {
             style={{ transform: "perspective(900px) rotateY(14deg)" }}
           >
             <img
-              src="images/contact-hero1.jpg"
+              src="images/contact-hero1.webp"
               alt="Green mountain travel landscape"
               className="h-20 w-full rounded-xl object-cover"
             />
@@ -586,7 +586,7 @@ export default function Reviews() {
             style={{ transform: "perspective(900px) rotateY(-12deg)" }}
           >
             <img
-              src="images/gundaru.jpg"
+              src="images/gundaru.webp"
               alt="Mountain landscape"
               className="h-20 w-full rounded-xl object-cover"
             />
@@ -656,19 +656,22 @@ export default function Reviews() {
             {
               icon: MessageSquareText,
               label: "Total Reviews",
-              value: totalReviews,
+              // value: totalReviews,
+              value: 5,
               color: "text-[#526b45]",
             },
             {
               icon: Star,
               label: "Average Rating",
-              value: `${averageRating} / 5`,
+              // value: `${averageRating} / 5`,
+              value: `5 / 5`,
               color: "text-amber-500",
             },
             {
               icon: ThumbsUp,
               label: "Helpful Votes",
-              value: totalHelpful,
+              value: 4,
+              // value: totalHelpful,
               color: "text-blue-600",
             },
           ].map((item) => {

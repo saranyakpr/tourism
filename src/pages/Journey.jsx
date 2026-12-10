@@ -3,6 +3,8 @@ import React from "react";
 import { Link } from "react-router-dom";
 import Homenavbar from "../component/Homenavbar";
 import Footer from "../component/Footer"
+import { TiLocationArrow } from "react-icons/ti";
+import { FaArrowRightLong } from "react-icons/fa6";
 
 const temples = [
   {
@@ -10,7 +12,7 @@ const temples = [
     location: "Tenkasi",
     description:
       "Discover the magnificent temple dedicated to Lord Shiva, known for its impressive Dravidian architecture and beautiful towering gopuram.",
-    image: "/temp1.avif",
+    image: "/temp1.webp",
     tag: "HISTORIC LANDMARK",
   },
   {
@@ -18,7 +20,7 @@ const temples = [
     location: "Panpoli",
     description:
       "Experience the peaceful spiritual atmosphere of this beautiful hilltop Murugan temple surrounded by scenic natural landscapes.",
-    image: "/temp7.avif",
+    image: "/temp7.webp",
     tag: "HILLTOP TEMPLE",
   },
   {
@@ -26,7 +28,7 @@ const temples = [
     location: "Alangulam",
     description:
       "Admire traditional pillars, intricate carvings and the timeless artistic beauty of South Indian temple architecture.",
-    image: "/temp4.avif",
+    image: "/temp4.webp",
     tag: "CULTURAL HERITAGE",
   },
 ];
@@ -102,7 +104,7 @@ export default function Journey() {
       <section className="relative flex min-h-[85vh] items-center overflow-hidden">
 
         <img
-          src="/temp3.jpg"
+          src="/temp3.webp"
           alt="Beautiful South Indian temple architecture"
           className="sacred-hero-image absolute inset-0 h-full w-full object-cover"
         />
@@ -206,7 +208,7 @@ export default function Journey() {
             <div className="absolute right-5 top-0 h-[300px] w-[68%] overflow-hidden rounded-t-full rounded-b-[35px] border-[7px] border-white shadow-2xl">
 
               <img
-                src="/temp4.avif"
+                src="/temp4.webp"
                 alt="Temple surrounded by nature"
                 className="h-full w-full object-cover"
               />
@@ -216,7 +218,7 @@ export default function Journey() {
             <div className="sacred-float absolute bottom-5 left-0 h-[190px] w-[48%] overflow-hidden rounded-[28px] border-[7px] border-white shadow-2xl">
 
               <img
-                src="/temp6.jpg"
+                src="/temp6.webp"
                 alt="Traditional temple architecture"
                 className="h-full w-full object-cover"
               />
@@ -514,7 +516,7 @@ export default function Journey() {
 
           <div className="group relative h-[300px] overflow-hidden rounded-[25px] md:col-span-2 md:h-full">
             <img
-              src="/temp6.jpg"
+              src="/temp6.webp"
               alt="Magnificent temple tower"
               className="h-full w-full object-cover transition duration-700 group-hover:scale-110"
             />
@@ -528,7 +530,7 @@ export default function Journey() {
 
             <div className="group relative h-[220px] overflow-hidden rounded-[25px] md:h-full">
               <img
-                src="/temp2.jpg"
+                src="/temp2.webp"
                 alt="Temple surrounded by nature"
                 className="h-full w-full object-cover transition duration-700 group-hover:scale-110"
               />
@@ -540,7 +542,7 @@ export default function Journey() {
 
             <div className="group relative h-[220px] overflow-hidden rounded-[25px] md:h-full">
               <img
-                src="/temp3.jpg"
+                src="/temp3.webp"
                 alt="Traditional temple carvings"
                 className="h-full w-full object-cover transition duration-700 group-hover:scale-110"
               />
@@ -576,8 +578,8 @@ export default function Journey() {
             </p>
           </div>
 
-          <div className="flex justify-center">
-            <div className="rounded-[25px] bg-white px-12 py-9 text-center shadow-md">
+          {/* <div className="flex justify-center">
+            <div className="rounded-[25px] bg-white px-12 py-9 text-center shadow-md z-10">
               <p className="text-xs font-bold tracking-[3px] text-[#a1844d]">
                 RECOMMENDED SEASON
               </p>
@@ -590,7 +592,7 @@ export default function Journey() {
                 Pleasant sightseeing weather
               </p>
             </div>
-          </div>
+          </div> */}
 
         </div>
       </section>
@@ -623,14 +625,14 @@ export default function Journey() {
               to="/tour-packages"
               className="inline-flex min-w-[220px] items-center justify-center gap-3 rounded-full bg-[#e8d5a5] px-8 py-4 font-bold text-[#382e20] shadow-lg transition duration-300 hover:-translate-y-1 hover:bg-white"
             >
-              Explore Tour Packages <span>→</span>
+              Explore Tour Packages <span><FaArrowRightLong /></span>
             </Link>
 
             <Link
               to="/destination"
               className="inline-flex min-w-[220px] items-center justify-center rounded-full border border-white/50 px-8 py-4 font-bold text-white transition duration-300 hover:-translate-y-1 hover:bg-white/10"
             >
-              Explore Destinations ↗
+              Explore Destinations <TiLocationArrow className="text-[1.5rem] ml-2" />
             </Link>
 
           </div>

@@ -154,32 +154,32 @@ const reasons = [
 // Existing gallery images preserved exactly
 const galleryImages = [
   {
-    src: "/images/fivefalls.png",
+    src: "/images/fivefalls.webp",
     title: "Five Falls (Aintharuvi)",
     alt: "Five separate streams of water cascading down the rocks at Five Falls in Courtallam, Tenkasi",
   },
   {
-    src: "/images/Kaasi Viswanathar Temple.png",
+    src: "/images/Kaasi Viswanathar Temple.webp",
     title: "Kasi Viswanathar Temple",
     alt: "The magnificent ancient Kasi Viswanathar Temple with its towering gopuram in Tenkasi",
   },
   {
-    src: "/images/mekkarai.png",
+    src: "/images/mekkarai.webp",
     title: "Mekkarai Hills",
     alt: "Beautiful green mountains and scenic landscapes of Mekkarai near Tenkasi",
   },
   {
-    src: "/images/thirumalai.png",
+    src: "/images/thirumalai.webp",
     title: "Thirumalai Kovil",
     alt: "Thirumalai Kovil hill temple surrounded by scenic green hills near Tenkasi",
   },
   {
-    src: "/images/anniyan.png",
+    src: "/images/anniyan.webp",
     title: "Anniyan Parai",
     alt: "A scenic natural rock formation and landscape near Tenkasi",
   },
   {
-    src: "/images/sv.jpg",
+    src: "/images/sv.webp",
     title: "Sambavar Vadakarai Sunflower Fields",
     alt: "Beautiful sunflower fields in Sambavar Vadakarai near Tenkasi",
   },
@@ -317,7 +317,7 @@ function AboutHeroSection({ title, subtitle, image }) {
   // Two hero background images
   const heroImages = [
     image,
-    "/images/sv.jpg",
+    "/images/sv.webp",
   ];
 
   const [activeHeroImage, setActiveHeroImage] = useState(0);
@@ -583,7 +583,7 @@ function WhoWeAreSection() {
         >
           <div className="relative overflow-hidden rounded-2xl">
             <motion.img
-              src="/images/c-image.jpg"
+              src="/images/c-image.webp"
               alt="Beautiful green nature in Tenkasi"
               className="h-[340px] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-108 md:h-[460px]"
             />
@@ -1781,7 +1781,7 @@ export default function About() {
         <AboutHeroSection
           title="Discover the Beauty of Tenkasi"
           subtitle="From refreshing waterfalls and green mountains to rich traditions and local flavours, discover everything that makes Tenkasi special."
-          image="/images/c-image.jpg"
+          image="/images/c-image.webp"
         />
 
         {/* 2. WHO WE ARE */}

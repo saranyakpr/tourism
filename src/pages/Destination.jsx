@@ -12,7 +12,7 @@ const destinations = [
     description:
       "Escape into peaceful hills, scenic landscapes and refreshing natural surroundings.",
     places: ["Western Ghats", "Kallaru"],
-    image: "/intoo1.jpg",
+    image: "/intoo1.webp",
    
   },
   {
@@ -22,7 +22,7 @@ const destinations = [
     description:
       "Feel the refreshing mist and discover the beautiful waterfalls of the Courtallam region.",
     places: ["Main Falls", "Five Falls", "Old Courtallam", "Tiger Falls"],
-    image: "/fall1.jpg",
+    image: "/fall1.webp",
    
   },
   {
@@ -32,7 +32,7 @@ const destinations = [
     description:
       "Explore beautiful temples, ancient architecture and the spiritual heritage of Tenkasi.",
     places: ["Kasi Viswanathar Temple", "Thirumalai Kovil",  "Mountain Temple"],
-    image: "/temp1.avif",
+    image: "/temp1.webp",
     
   },
   {
@@ -42,7 +42,7 @@ const destinations = [
     description:
       "Discover quieter corners, scenic viewpoints and memorable places away from the usual routes.",
     places: ["Gundar Dam","Ramanathi Dam","Mekkarai Dam","Thenmalai Dam"],
-    image: "/bey1.avif",
+    image: "/bey1.webp",
     
   },
   {
@@ -53,7 +53,7 @@ const destinations = [
       "Enjoy calm surroundings, green landscapes and relaxing outdoor experiences.",
     places: ["Sunflower Garden", "Ottakal viewpoints", "Anniyan Parai Viewpoint","Karuppanadhi" ],
     image:
-      "/natureex1.jpg",
+      "/natureex1.webp",
     
   },
   {
@@ -64,7 +64,7 @@ const destinations = [
       "Find beautiful surroundings and peaceful places for a memorable getaway.",
     places: ["North Maasi Street", "Municipal Market","Swami sannathi Bazaar","Amman Sannathi Bazaar"],
     image:
-      "/natureex2.jpg",
+      "/natureex2.webp",
     
   },
 ];
@@ -208,7 +208,7 @@ export default function Destination() {
           loop
           playsInline
           preload="auto"
-          poster="/fall1.jpg"
+          poster="/fall1.webp"
         >
           <source
             src="/video/tenkasi.mp4"
@@ -405,7 +405,7 @@ export default function Destination() {
                       loading="lazy"
                       onError={(e) => {
                         e.currentTarget.onerror = null;
-                        e.currentTarget.src = "/fall1.jpg";
+                        e.currentTarget.src = "/fall1.webp";
                       }}
                       className="destination-image h-full w-full object-cover"
                     />
@@ -591,7 +591,7 @@ export default function Destination() {
                 <div className="tenkasi-float-one absolute right-5 top-5 h-[220px] w-[175px] overflow-hidden rounded-[90px] border-4 border-white/20 shadow-2xl md:right-12 md:h-[270px] md:w-[205px]">
 
                   <img
-                    src="/fall1.jpg"
+                    src="/fall1.webp"
                     alt="Courtallam waterfall"
                     loading="lazy"
                     className="h-full w-full object-cover"
@@ -603,7 +603,7 @@ export default function Destination() {
                 <div className="tenkasi-float-two absolute left-2 top-20 h-[145px] w-[145px] overflow-hidden rounded-[25px] border-4 border-white/20 shadow-2xl md:left-5 md:h-[165px] md:w-[165px]">
 
                   <img
-                    src="/fall2.jpg"
+                    src="/fall2.webp"
                     alt="Beautiful waterfall in Tenkasi"
                     loading="lazy"
                     className="h-full w-full object-cover"
@@ -615,7 +615,7 @@ export default function Destination() {
                 <div className="tenkasi-float-three absolute bottom-0 right-16 h-[125px] w-[165px] overflow-hidden rounded-[25px] border-4 border-white/20 shadow-2xl md:bottom-0 md:right-20 md:h-[145px] md:w-[185px]">
 
                   <img
-                    src="/temp1.avif"
+                    src="/temp1.webp"
                     alt="Tenkasi destination"
                     loading="lazy"
                     className="h-full w-full object-cover"

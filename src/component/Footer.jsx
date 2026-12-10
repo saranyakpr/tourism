@@ -178,7 +178,7 @@ export default function Footer() {
           </p>
 
           <p className="text-gray-400 text-xs sm:text-sm flex items-center gap-2">
-            Made with <span className="text-red-400">♥</span> for Tenkasi Tourism
+            Made with <span className="text-red-400 text-lg">♥</span> for Tenkasi Tourism
           </p>
 
         </div>
