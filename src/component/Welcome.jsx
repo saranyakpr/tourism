@@ -46,8 +46,6 @@ export default function Welcome() {
       className="relative w-full bg-[#FAF9F2] py-25 px-3 md:px-10"
     >
 
-      {/* Main Background Box */}
-
       <div
         className="relative max-w-7xl mx-auto min-h-[650px] rounded-[35px] overflow-hidden shadow-2xl bg-cover bg-center"
         style={{
@@ -55,15 +53,9 @@ export default function Welcome() {
         }}
       >
 
-        {/* Cream Overlay */}
-
         <div className="absolute inset-0 bg-transparent"></div>
 
-        {/* Soft Cream Gradient */}
-
         <div className="absolute inset-0 bg-transparent"></div>
-
-        {/* Box Content */}
 
         <div className="relative z-8 w-full px-6 md:px-10 lg:px-14 py-14">
 
@@ -86,8 +78,6 @@ export default function Welcome() {
               }}
             >
 
-              {/* Welcome Badge */}
-
               <motion.div
                 variants={revealVariants}
                 transition={{ duration: 0.8, ease: "easeOut" }}
@@ -100,8 +90,6 @@ export default function Welcome() {
                 </span>
               </motion.div>
 
-              {/* Small Heading */}
-
               <motion.p
                 variants={revealVariants}
                 transition={{ duration: 0.8 }}
@@ -109,8 +97,6 @@ export default function Welcome() {
               >
                 Discover • Explore • Experience
               </motion.p>
-
-              {/* Main Title */}
 
               <motion.h2
                 variants={{
@@ -138,8 +124,6 @@ export default function Welcome() {
                 </span>
               </motion.h2>
 
-              {/* Description */}
-
               <motion.p
                 variants={revealVariants}
                 transition={{ duration: 0.9 }}
@@ -149,8 +133,6 @@ export default function Welcome() {
                 and beautiful green forests of Tenkasi.
                 Experience unforgettable moments with every journey.
               </motion.p>
-
-              {/* Our Story Button */}
 
               <motion.div
                 variants={{
@@ -204,14 +186,14 @@ export default function Welcome() {
                 </div>
               </motion.div>
 
-              {/* Image 2 */}
+              {/* Image 2 - Historical Temple */}
 
               <motion.div
                 initial={reduceMotion ? false : { opacity: 0, x: 60, y: 40, scale: 0.9 }}
                 whileInView={{ opacity: 1, x: 0, y: 0, scale: 1 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 1, delay: 0.2, ease: "easeOut" }}
-                className="absolute top-24 right-0 md:right-4 w-48 h-60 md:w-56 md:h-64 rounded-3xl overflow-hidden shadow-2xl border-4 border-white/90 animate-float-delay"
+                className="absolute top-24 right-0 md:right-4 w-48 h-60 md:w-56 md:h-64 rounded-3xl overflow-hidden shadow-2xl border-4 border-white/90 animate-float-delay z-10"
               >
                 <img
                   src={images[1].image}

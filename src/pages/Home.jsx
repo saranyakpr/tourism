@@ -6,6 +6,7 @@ import Promise from "../component/Promise";
 import Footer from "../component/Footer";
 import Scrolltop from "../component/Scrolltop";
 import Map from "../component/Map";
+import Packages from "../component/Packages"
 
 export default function Home(){
     return(
@@ -15,6 +16,7 @@ export default function Home(){
         <Hero></Hero>
         <Welcome></Welcome>
         <Promise></Promise>
+    <Packages></Packages>
         <Scrolltop></Scrolltop>
         <Map></Map>
     <Footer></Footer>
